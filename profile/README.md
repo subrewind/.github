@@ -30,7 +30,7 @@ SubRewind 是一个自托管的英语学习系统，当前已落地的功能有�
 ```shell
 docker compose up -d
 ```
-5. 在浏览器中打开 http://localhost:7101，localhost可改为你执行上述命令的电脑的ip，便可在局域网中访问。
+5. 在浏览器中打开 http://localhost:7101， localhost可改为你执行上述命令的电脑的ip，便可在局域网中访问。
 
 ## 架构总览
 
